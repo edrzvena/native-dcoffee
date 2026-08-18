@@ -36,6 +36,9 @@ yarn-error.*
 # typescript
 *.tsbuildinfo
 
+# screenshot perbandingan web vs device (lihat CLAUDE.md bagian 5)
+screenshot/
+
 app-example
 
 # generated native folders
